@@ -1,0 +1,6 @@
+file_name,data_origin,version_or_capture,sha256,source_url
+HollywoodMovies2018.csv,Lock5Data HollywoodMovies2018,4.0.1,745db60652cdab097e8e63f2619664e23e0e0751ebe050ca071b36a83b2d1d0b,https://cran.r-project.org/package=Lock5Data
+HollywoodMovies2019_2023.csv,Lock5Data HollywoodMovies,4.0.1,3090957c99d742cc5563583b8d6530dc5f3afe1ae0b8bb9615f497fec681d179,https://cran.r-project.org/package=Lock5Data
+tmdb_cast.zip,Alan Vourch TMDB metadata archive,1089,f91a116b47a2a153119f6362b3093443d9c0e02f0414154dcd3a3e5b1c19a054,https://www.kaggle.com/datasets/alanvourch/tmdb-movies-daily-updates/versions/1089
+title.basics.tsv.gz,Official IMDb title data,2026-12-11,64070237bd74703b8194d030766eceda2db5f270864ec70bbeeec2799f3a85da,https://datasets.imdbws.com/title.basics.tsv.gz
+ratings_expanded.tsv.gz,Official IMDb ratings data,2026-12-11,0a0ad7997e6b9e184e27c258e8736ee199c752a9b31850af3b1b8ddef478d5f8,https://datasets.imdbws.com/title.ratings.tsv.gz
