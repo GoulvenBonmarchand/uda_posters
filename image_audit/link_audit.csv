@@ -1,0 +1,13 @@
+match_status,count
+metadata_eligible,1597
+ambiguous_tmdb_title_year,150
+unmatched_title_year,144
+animation,124
+not_english_original_language,59
+invalid_opening_pair,38
+inconsistent_imdb_title,6
+duplicate_title_id_across_opening_records,6
+imdb_not_nonadult_movie,6
+inconsistent_imdb_release_year,4
+missing_genre_or_short_runtime,4
+missing_valid_poster_path,1

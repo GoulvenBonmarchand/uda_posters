@@ -1,0 +1,155 @@
+Verified files: 11
+          budget_usd            budget_source         
+                self      other          self    other
+imdb_id                                               
+tt2531318        5.0  5000000.0          TMDB  TheWrap
+Film records: 1523
+              stage  films
+    Opening records   2139
+     Eligible links   1597
+    Verified images   1523
+Comparable openings   1522
+  All four features   1233
+    Budget observed   1037
+         group    n  budget_observed  median_theaters  median_gross  median_votes
+          Main 1037             1037             2737      8.74e+06        105113
+Missing budget  196                0            106.5        135000        5936.5
+       No face  289              238             2358      6.57e+06         65439
+                   Unnamed: 0     mean  sd_population
+         detail_concentration 0.404267       0.149965
+   detail_spatial_compactness 0.122270       0.077566
+                face_area_gap 0.044119       0.095586
+face_surround_detail_contrast 0.051620       0.136372
+M1: 1037 films, 5 columns
+M2: 1037 films, 36 columns
+M3: 1037 films, 37 columns
+['const', 'detail_concentration', 'detail_spatial_compactness', 'face_area_gap', 'face_surround_detail_contrast', 'genre_Action', 'genre_Adventure', 'genre_Comedy', 'genre_Crime', 'genre_Documentary', 'genre_Drama', 'genre_Family', 'genre_Fantasy', 'genre_History', 'genre_Horror', 'genre_Music', 'genre_Mystery', 'genre_Romance', 'genre_Science Fiction', 'genre_Thriller', 'genre_War', 'genre_Western', 'year_2013', 'year_2014', 'year_2015', 'year_2016', 'year_2017', 'year_2018', 'year_2019', 'year_2020', 'year_2021', 'year_2022', 'year_2023', 'log_budget', 'runtime_minutes', 'log_lead', 'log_theaters']
+       sample  step              outcome    n       r2  adjusted_r2  joint_feature_p
+         Main     1    log_opening_gross 1037 0.040608     0.036890         0.000000
+         Main     1       log_imdb_votes 1037 0.004806     0.000949         0.335766
+         Main     2    log_opening_gross 1037 0.527774     0.511263         0.134617
+         Main     2       log_imdb_votes 1037 0.501490     0.484060         0.131967
+         Main     3    log_opening_gross 1037 0.872621     0.868035         0.009637
+         Main     3       log_imdb_votes 1037 0.526384     0.509334         0.067708
+         Main     3 gross_minus_votes_sd 1037 0.690815     0.679684         0.047317
+Controls only     3    log_opening_gross 1037 0.870579     0.866454              NaN
+Controls only     3       log_imdb_votes 1037 0.522399     0.507177              NaN
+sample
+Main                                        1037
+Controls only                               1037
+600+ theaters                                783
+Excluding 2020-2021                          961
+Including missing budgets                   1233
+Complete lead records                       1232
+Omit corrected film                         1036
+Omit film and reselect genres               1036
+Fixed genres - 600+ theaters                 783
+Fixed genres - Excluding 2020-2021           961
+Fixed genres - Including missing budgets    1233
+Archived budget audit                       1037
+Distributor and cubic reach                 1037
+Rated films                                  276
+Rated films plus age                         276
+Cubic reach                                 1037
+Distributor labels                          1037
+Add both benchmarks                         1037
+Three features on main                      1037
+Include undetected faces                    1275
+Only detail_concentration                   1037
+Only detail_spatial_compactness             1037
+Only face_area_gap                          1037
+Only face_surround_detail_contrast          1037
+Verified 325 numerical checks across 65 fits.
+          outcome  step                       feature  beta_pct  low_pct  high_pct    holm_p
+log_opening_gross     1          detail_concentration  -35.6545 -46.0184  -23.3008       NaN
+log_opening_gross     1    detail_spatial_compactness   21.2439  2.60245   43.2724       NaN
+log_opening_gross     1                 face_area_gap  -3.12195 -15.6966   11.3284       NaN
+log_opening_gross     1 face_surround_detail_contrast   24.4563  9.70454   41.1918       NaN
+   log_imdb_votes     1          detail_concentration  -9.37053 -18.2145  0.429804       NaN
+   log_imdb_votes     1    detail_spatial_compactness   5.73088 -4.74187    17.355       NaN
+   log_imdb_votes     1                 face_area_gap  -2.09232  -10.772   7.43164       NaN
+   log_imdb_votes     1 face_surround_detail_contrast   3.25801 -4.91484   12.1333       NaN
+log_opening_gross     2          detail_concentration  -10.3005 -22.0998   3.28608       NaN
+log_opening_gross     2    detail_spatial_compactness  0.376722 -11.5905   13.9638       NaN
+log_opening_gross     2                 face_area_gap    9.8436 -1.85829   22.9408       NaN
+log_opening_gross     2 face_surround_detail_contrast   9.19242 -1.39393   20.9153       NaN
+   log_imdb_votes     2          detail_concentration   3.91107 -3.79669   12.2364       NaN
+   log_imdb_votes     2    detail_spatial_compactness  -1.13096 -8.90649   7.30827       NaN
+   log_imdb_votes     2                 face_area_gap   6.76647 0.216021   13.7451       NaN
+   log_imdb_votes     2 face_surround_detail_contrast   4.50704 -1.71839   11.1268       NaN
+log_opening_gross     3          detail_concentration   8.64962  1.45773   16.3513 0.0529231
+log_opening_gross     3    detail_spatial_compactness  -8.56098  -14.197  -2.55479 0.0234987
+log_opening_gross     3                 face_area_gap  0.732013 -5.42972   7.29521  0.820668
+log_opening_gross     3 face_surround_detail_contrast   5.98055 0.578593   11.6726 0.0591679
+   log_imdb_votes     3          detail_concentration  0.531565 -6.79199   8.43055         1
+   log_imdb_votes     3    detail_spatial_compactness    0.4725 -7.27913   8.87218         1
+   log_imdb_votes     3                 face_area_gap   8.37335  1.98281   15.1643 0.0382503
+   log_imdb_votes     3 face_surround_detail_contrast   5.04669 -1.00952   11.4734  0.312134
+                   Unnamed: 0  pointwise_low  pointwise_high  valid_draws
+         detail_concentration     -0.0125065       0.0843948         5000
+   detail_spatial_compactness     -0.0989694       0.0052622         5000
+                face_area_gap     -0.0960779      -0.0180448         5000
+face_surround_detail_contrast     -0.0480031       0.0301218         5000
+Paired bootstrap, independent refits of 24 deletion endpoints and consistency checks passed.
+       outcome                          feature    n Difference per SD            95% CI  Holm p
+ Opening gross             Detail hotspot share 1037           +8.65%* [+1.46%, +16.35%]  0.0529
+ Opening gross       Detail spatial compactness 1037          -8.56%** [-14.20%, -2.55%]  0.0235
+ Opening gross           Dominant-face area gap 1037            +0.73%  [-5.43%, +7.30%]  0.8207
+ Opening gross Face-to-surround detail contrast 1037           +5.98%* [+0.58%, +11.67%]  0.0592
+IMDb votes + 1             Detail hotspot share 1037            +0.53%  [-6.79%, +8.43%]       1
+IMDb votes + 1       Detail spatial compactness 1037            +0.47%  [-7.28%, +8.87%]       1
+IMDb votes + 1           Dominant-face area gap 1037          +8.37%** [+1.98%, +15.16%]  0.0383
+IMDb votes + 1 Face-to-surround detail contrast 1037            +5.05% [-1.01%, +11.47%]  0.3121
+                      feature  gross_std  votes_std        beta    holm_p  pointwise_low  pointwise_high
+         detail_concentration  0.0400244 0.00398374   0.0360407  0.306606     -0.0125065       0.0843948
+   detail_spatial_compactness -0.0431797 0.00354213  -0.0467218  0.278596     -0.0989694       0.0052622
+                face_area_gap 0.00351885  0.0604237  -0.0569049 0.0321965     -0.0960779      -0.0180448
+face_surround_detail_contrast  0.0280242  0.0369963 -0.00897205  0.652125     -0.0480031       0.0301218
+                      feature           outcome  reach_pct   m2_slope   m3_slope  difference
+         detail_concentration log_opening_gross   -26.2268  -0.108704  0.0829581   -0.191662
+   detail_spatial_compactness log_opening_gross    15.9517 0.00376015 -0.0894979    0.093258
+                face_area_gap log_opening_gross    14.7319  0.0938874 0.00729346   0.0865939
+face_surround_detail_contrast log_opening_gross    4.85231  0.0879415  0.0580854   0.0298561
+         detail_concentration    log_imdb_votes   -26.2268  0.0383653 0.00530157   0.0330637
+   detail_spatial_compactness    log_imdb_votes    15.9517 -0.0113741 0.00471387  -0.0160879
+                face_area_gap    log_imdb_votes    14.7319  0.0654737   0.080412  -0.0149383
+face_surround_detail_contrast    log_imdb_votes    4.85231  0.0440843  0.0492347 -0.00515047
+PySensemakr verified by residual projections and 24 independent benchmark calculations.
+          outcome                       feature    n       beta    se_ols   df  partial_r2   rv_zero  rv_alpha05_classical_unadjusted    scale  abs_rv_check_difference
+log_opening_gross    detail_spatial_compactness 1037 -0.0894979 0.0305964 1000  0.00848369 0.0883209                        0.0299554 0.967543              2.10998e-13
+   log_imdb_votes                 face_area_gap 1037   0.080412 0.0319811 1000  0.00628231  0.076413                        0.0172743  1.01133              1.26316e-13
+log_opening_gross          detail_concentration 1037  0.0829581 0.0329681 1000  0.00629199 0.0764699                        0.0173348  1.04254              2.93029e-13
+log_opening_gross face_surround_detail_contrast 1037  0.0580854 0.0247527 1000  0.00547653 0.0715048                        0.0120481 0.782748              3.41394e-15
+          outcome  benchmark  multiplier  adjusted_pct
+log_opening_gross log_budget           1      -7.70731
+log_opening_gross log_budget           2      -6.84499
+log_opening_gross log_budget           3      -5.97394
+log_opening_gross   log_lead           1      -8.35086
+log_opening_gross   log_lead           2      -8.14001
+log_opening_gross   log_lead           3      -7.92841
+   log_imdb_votes log_budget           1       4.58147
+   log_imdb_votes log_budget           2       0.89724
+   log_imdb_votes log_budget           3      -2.68172
+   log_imdb_votes   log_lead           1       8.35945
+   log_imdb_votes   log_lead           2       8.34555
+   log_imdb_votes   log_lead           3       8.33165
+log_opening_gross log_budget           1       7.94066
+log_opening_gross log_budget           2       7.23608
+log_opening_gross log_budget           3       6.53588
+log_opening_gross   log_lead           1       8.25841
+log_opening_gross   log_lead           2       7.86761
+log_opening_gross   log_lead           3       7.47722
+log_opening_gross log_budget           1       5.22417
+log_opening_gross log_budget           2       4.47266
+log_opening_gross log_budget           3       3.72599
+log_opening_gross   log_lead           1       5.68735
+log_opening_gross   log_lead           2       5.39418
+log_opening_gross   log_lead           3       5.10103
+Figure_E1.png
+Figure_E2.png
+Figure_E3.png
+Figure_E4.png
+Figure_E5.png
+Figure_E6.png
+residuals.png
+Completed all specifications.

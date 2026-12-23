@@ -1,0 +1,5 @@
+source,raters,feature,n,spearman_rho,baseline_rho
+Team 6 validation results follow-up,Jessica and Rita,detail_concentration,50,0.553,-0.527
+Team 6 validation results follow-up,Jessica and Rita,detail_spatial_compactness,50,0.449,-0.527
+Team 6 validation results follow-up,Jessica and Rita,face_area_gap,50,0.665,0.686
+Team 6 validation results follow-up,Jessica and Rita,face_surround_detail_contrast,40,-0.220,0.653

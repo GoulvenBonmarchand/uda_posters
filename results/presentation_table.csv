@@ -1,0 +1,9 @@
+outcome,feature,n,Difference per SD,95% CI,Holm p
+Opening gross,Detail hotspot share,1037,+8.65%*,"[+1.46%, +16.35%]",0.0529
+Opening gross,Detail spatial compactness,1037,-8.56%**,"[-14.20%, -2.55%]",0.0235
+Opening gross,Dominant-face area gap,1037,+0.73%,"[-5.43%, +7.30%]",0.8207
+Opening gross,Face-to-surround detail contrast,1037,+5.98%*,"[+0.58%, +11.67%]",0.0592
+IMDb votes + 1,Detail hotspot share,1037,+0.53%,"[-6.79%, +8.43%]",1.0000
+IMDb votes + 1,Detail spatial compactness,1037,+0.47%,"[-7.28%, +8.87%]",1.0000
+IMDb votes + 1,Dominant-face area gap,1037,+8.37%**,"[+1.98%, +15.16%]",0.0383
+IMDb votes + 1,Face-to-surround detail contrast,1037,+5.05%,"[-1.01%, +11.47%]",0.3121
