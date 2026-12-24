@@ -1,0 +1,5 @@
+Feature,Measurement on the full poster,1 SD
+H   Hotspot share,"Share of detail in the 14 busiest of 54 tiles, adjusted for the share under uniform detail.",0.1500
+C   Compactness,Higher values indicate a smaller weighted spread of detail around its center.,0.0776
+G   Face area gap,"Largest minus second-largest face box, divided by poster area. A single face has a zero runner-up.",9.56 pp
+F   Face contrast,"Normalized difference in texture between the largest face box and the adjacent band, excluding other faces.",0.1364

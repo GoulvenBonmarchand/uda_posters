@@ -1,0 +1,30 @@
+imdb_id,mojo_opening_gross_usd,mojo_opening_theaters,mojo_release_url,title,release_year,opening_gross_usd,opening_theaters,archive_venue_matches,archive_gross_within_5000,spot_check_type,poster_available,gross_difference_usd
+tt1981677,5149433,335,https://www.boxofficemojo.com/release/rl3949495809/weekend/,Pitch Perfect,2012,5150000,335.0,True,True,year_wide_limited_pair,True,-567
+tt1366365,1831588,1511,https://www.boxofficemojo.com/release/rl1464501761/weekend/,The Cold Light of Day,2012,1830000,1511.0,True,True,year_wide_limited_pair,True,1588
+tt2132285,214395,5,https://www.boxofficemojo.com/release/rl3846669825/weekend/,The Bling Ring,2013,210000,5.0,True,True,year_wide_limited_pair,True,4395
+tt0359950,12765508,2909,https://www.boxofficemojo.com/release/rl3430516225/weekend/,The Secret Life of Walter Mitty,2013,12770000,2909.0,True,True,year_wide_limited_pair,True,-4492
+tt2305051,606810,21,https://www.boxofficemojo.com/release/rl1367049729/weekend/,Wild,2014,610000,21.0,True,True,year_wide_limited_pair,True,-3190
+tt2183034,8364658,3230,https://www.boxofficemojo.com/release/rl592545281/weekend/,Earth to Echo,2014,8360000,3230.0,True,True,year_wide_limited_pair,True,4658
+tt3416744,123238,4,https://www.boxofficemojo.com/release/rl4283532801/weekend/,The End of the Tour,2015,120000,4.0,True,True,year_wide_limited_pair,True,3238
+tt3660770,4577861,2012,https://www.boxofficemojo.com/release/rl392529409/weekend/,Monkey Kingdom,2015,4580000,2012.0,True,True,year_wide_limited_pair,True,-2139
+tt3882074,52574,4,https://www.boxofficemojo.com/release/rl2826864129/weekend/,The Eagle Huntress,2016,50000,4.0,True,True,year_wide_limited_pair,True,2574
+tt2869728,35243095,3175,https://www.boxofficemojo.com/release/rl678200833/weekend/,Ride Along 2,2016,35240000,3175.0,True,True,year_wide_limited_pair,True,3095
+tt5478478,22849,3,https://www.boxofficemojo.com/release/rl2265089537/weekend/,Hostiles,2017,20000,3.0,True,True,year_wide_limited_pair,True,2849
+tt5657846,29651193,3575,https://www.boxofficemojo.com/release/rl0034305/weekend/,Daddy's Home 2,2017,29650000,3575.0,True,True,year_wide_limited_pair,True,1193
+tt2368254,60491,4,https://www.boxofficemojo.com/release/rl2617542145/weekend/,A Private War,2018,60000,4.0,True,True,year_wide_limited_pair,True,491
+tt7349662,10845330,1512,https://www.boxofficemojo.com/release/rl1862567425/weekend/,BlacKkKlansman,2018,10850000,1512.0,True,True,year_wide_limited_pair,True,-4670
+tt10003978,36425,7,https://www.boxofficemojo.com/release/rl17335809/weekend/,Fiddler: A Miracle of Miracles,2019,40000,7.0,True,True,year_wide_limited_pair,True,-3575
+tt1478839,8137584,2765,https://www.boxofficemojo.com/release/rl2668004865/weekend/,The Art of Racing in the Rain,2019,8140000,2765.0,True,True,year_wide_limited_pair,True,-2416
+tt10334456,37828,4,https://www.boxofficemojo.com/release/rl2662957569/weekend/,Once Were Brothers: Robbie Robertson and the Band,2020,40000,4.0,True,True,year_wide_limited_pair,True,-2172
+tt8544498,8170315,2718,https://www.boxofficemojo.com/release/rl4127819265/weekend/,The Way Back,2020,8170000,2718.0,True,True,year_wide_limited_pair,False,315
+tt2304637,42953,24,https://www.boxofficemojo.com/release/rl3758850817/weekend/,Flag Day,2021,40000,24.0,True,True,year_wide_limited_pair,True,2953
+tt10665338,49404980,3705,https://www.boxofficemojo.com/release/rl319063553/weekend/,Halloween Kills,2021,49400000,3705.0,True,True,year_wide_limited_pair,True,4980
+tt15255876,669161,470,https://www.boxofficemojo.com/release/rl3325788929/weekend/,Emily the Criminal,2022,670000,470.0,True,True,year_wide_limited_pair,True,-839
+tt21192142,117965,4,https://www.boxofficemojo.com/release/rl4171596545/weekend/,All of Us Strangers,2023,120000,4.0,True,True,year_wide_limited_pair,True,-2035
+tt0439572,55043679,4234,https://www.boxofficemojo.com/release/rl2225635841/weekend/,The Flash,2023,55040000,4234.0,True,True,year_wide_limited_pair,True,3679
+tt2278388,811166,4,https://www.boxofficemojo.com/release/rl475497985/weekend/,The Grand Budapest Hotel,2014,810000,4.0,True,True,high_gross_per_venue,True,1166
+tt3783958,881104,5,https://www.boxofficemojo.com/release/rl241141249/weekend/,La La Land,2016,880000,5.0,True,True,high_gross_per_venue,True,1104
+tt2179136,633456,4,https://www.boxofficemojo.com/release/rl2923660801/weekend/,American Sniper,2014,630000,4.0,True,True,high_gross_per_venue,True,3456
+tt1560747,736311,5,https://www.boxofficemojo.com/release/rl2422441473/weekend/,The Master,2012,740000,5.0,True,True,high_gross_per_venue,True,-3689
+tt14230388,853382,6,https://www.boxofficemojo.com/release/rl1592820481/weekend/,Asteroid City,2023,850000,6.0,True,True,high_gross_per_venue,True,3382
+tt10648342,144165107,4375,https://www.boxofficemojo.com/release/rl3523577345/weekend/,Thor: Love and Thunder,2022,144170000,4375.0,True,True,year_wide_limited_pair,True,-4893

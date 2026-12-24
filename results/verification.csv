@@ -1,0 +1,326 @@
+check,max_abs_error,tolerance
+Main M1 log_opening_gross coefficients,6.661338147750939e-16,1e-08
+Main M1 log_opening_gross HC3 SE,5.551115123125783e-17,1e-08
+Main M1 log_opening_gross intervals,7.771561172376096e-16,1e-08
+Main M1 log_opening_gross p,5.551115123125783e-16,1e-08
+Main M1 log_imdb_votes coefficients,3.8163916471489756e-16,1e-08
+Main M1 log_imdb_votes HC3 SE,4.163336342344337e-17,1e-08
+Main M1 log_imdb_votes intervals,4.718447854656915e-16,1e-08
+Main M1 log_imdb_votes p,5.10702591327572e-15,1e-08
+Main M2 log_opening_gross coefficients,1.3440637491868301e-14,1e-08
+Main M2 log_opening_gross HC3 SE,2.4424906541753444e-15,1e-08
+Main M2 log_opening_gross intervals,1.4210854715202004e-14,1e-08
+Main M2 log_opening_gross p,4.707345624410664e-14,1e-08
+Main M2 log_imdb_votes coefficients,1.4988010832439613e-14,1e-08
+Main M2 log_imdb_votes HC3 SE,1.4432899320127035e-15,1e-08
+Main M2 log_imdb_votes intervals,1.587618925213974e-14,1e-08
+Main M2 log_imdb_votes p,3.7247982476174e-14,1e-08
+Main M3 log_opening_gross coefficients,1.687538997430238e-14,1e-08
+Main M3 log_opening_gross HC3 SE,3.83026943495679e-15,1e-08
+Main M3 log_opening_gross intervals,2.398081733190338e-14,1e-08
+Main M3 log_opening_gross p,2.1094237467877974e-14,1e-08
+Main M3 log_opening_gross Holm,0.0,1e-08
+Main M3 log_imdb_votes coefficients,8.881784197001252e-15,1e-08
+Main M3 log_imdb_votes HC3 SE,1.1102230246251565e-15,1e-08
+Main M3 log_imdb_votes intervals,9.992007221626409e-15,1e-08
+Main M3 log_imdb_votes p,1.2378986724570495e-14,1e-08
+Main M3 log_imdb_votes Holm,0.0,1e-08
+Main M3 gross_minus_votes_sd coefficients,5.773159728050814e-15,1e-08
+Main M3 gross_minus_votes_sd HC3 SE,2.275957200481571e-15,1e-08
+Main M3 gross_minus_votes_sd intervals,6.217248937900877e-15,1e-08
+Main M3 gross_minus_votes_sd p,6.994405055138486e-15,1e-08
+Main M3 gross_minus_votes_sd Holm,0.0,1e-08
+Main pairing,3.694961003830599e-16,1e-08
+Controls only M3 log_opening_gross coefficients,5.10702591327572e-15,1e-08
+Controls only M3 log_opening_gross HC3 SE,2.6645352591003757e-15,1e-08
+Controls only M3 log_opening_gross intervals,9.769962616701378e-15,1e-08
+Controls only M3 log_opening_gross p,2.90878432451791e-14,1e-08
+Controls only M3 log_imdb_votes coefficients,5.10702591327572e-15,1e-08
+Controls only M3 log_imdb_votes HC3 SE,9.992007221626409e-16,1e-08
+Controls only M3 log_imdb_votes intervals,7.105427357601002e-15,1e-08
+Controls only M3 log_imdb_votes p,1.0658141036401503e-14,1e-08
+600+ theaters M3 log_opening_gross coefficients,1.354472090042691e-14,1e-08
+600+ theaters M3 log_opening_gross HC3 SE,8.992806499463768e-15,1e-08
+600+ theaters M3 log_opening_gross intervals,3.1308289294429414e-14,1e-08
+600+ theaters M3 log_opening_gross p,2.1094237467877974e-14,1e-08
+600+ theaters M3 log_opening_gross Holm,0.0,1e-08
+600+ theaters M3 log_imdb_votes coefficients,7.105427357601002e-15,1e-08
+600+ theaters M3 log_imdb_votes HC3 SE,2.4424906541753444e-15,1e-08
+600+ theaters M3 log_imdb_votes intervals,1.1546319456101628e-14,1e-08
+600+ theaters M3 log_imdb_votes p,2.2093438190040615e-14,1e-08
+600+ theaters M3 log_imdb_votes Holm,0.0,1e-08
+600+ theaters M3 gross_minus_votes_sd coefficients,9.71445146547012e-16,1e-08
+600+ theaters M3 gross_minus_votes_sd HC3 SE,1.942890293094024e-16,1e-08
+600+ theaters M3 gross_minus_votes_sd intervals,1.1102230246251565e-15,1e-08
+600+ theaters M3 gross_minus_votes_sd p,6.217248937900877e-15,1e-08
+600+ theaters M3 gross_minus_votes_sd Holm,0.0,1e-08
+600+ theaters pairing,2.983724378680108e-16,1e-08
+Excluding 2020-2021 M3 log_opening_gross coefficients,1.1546319456101628e-14,1e-08
+Excluding 2020-2021 M3 log_opening_gross HC3 SE,1.0547118733938987e-15,1e-08
+Excluding 2020-2021 M3 log_opening_gross intervals,1.3322676295501878e-14,1e-08
+Excluding 2020-2021 M3 log_opening_gross p,2.6645352591003757e-14,1e-08
+Excluding 2020-2021 M3 log_opening_gross Holm,0.0,1e-08
+Excluding 2020-2021 M3 log_imdb_votes coefficients,4.6629367034256575e-15,1e-08
+Excluding 2020-2021 M3 log_imdb_votes HC3 SE,3.219646771412954e-15,1e-08
+Excluding 2020-2021 M3 log_imdb_votes intervals,8.104628079763643e-15,1e-08
+Excluding 2020-2021 M3 log_imdb_votes p,9.658940314238862e-15,1e-08
+Excluding 2020-2021 M3 log_imdb_votes Holm,0.0,1e-08
+Excluding 2020-2021 M3 gross_minus_votes_sd coefficients,3.1086244689504383e-15,1e-08
+Excluding 2020-2021 M3 gross_minus_votes_sd HC3 SE,4.718447854656915e-16,1e-08
+Excluding 2020-2021 M3 gross_minus_votes_sd intervals,3.552713678800501e-15,1e-08
+Excluding 2020-2021 M3 gross_minus_votes_sd p,2.9976021664879227e-15,1e-08
+Excluding 2020-2021 M3 gross_minus_votes_sd Holm,0.0,1e-08
+Excluding 2020-2021 pairing,4.3194614551822497e-16,1e-08
+Including missing budgets M3 log_opening_gross coefficients,2.3092638912203256e-14,1e-08
+Including missing budgets M3 log_opening_gross HC3 SE,2.7755575615628914e-15,1e-08
+Including missing budgets M3 log_opening_gross intervals,2.886579864025407e-14,1e-08
+Including missing budgets M3 log_opening_gross p,4.1300296516055823e-14,1e-08
+Including missing budgets M3 log_opening_gross singleton slopes,1.2434497875801753e-14,1e-08
+Including missing budgets M3 log_opening_gross Holm,0.0,1e-08
+Including missing budgets M3 log_imdb_votes coefficients,1.4432899320127035e-14,1e-08
+Including missing budgets M3 log_imdb_votes HC3 SE,5.551115123125783e-16,1e-08
+Including missing budgets M3 log_imdb_votes intervals,1.554312234475219e-14,1e-08
+Including missing budgets M3 log_imdb_votes p,2.5868196473766147e-14,1e-08
+Including missing budgets M3 log_imdb_votes singleton slopes,3.26405569239796e-14,1e-08
+Including missing budgets M3 log_imdb_votes Holm,0.0,1e-08
+Complete lead records M3 log_opening_gross coefficients,2.3092638912203256e-14,1e-08
+Complete lead records M3 log_opening_gross HC3 SE,2.7755575615628914e-15,1e-08
+Complete lead records M3 log_opening_gross intervals,2.886579864025407e-14,1e-08
+Complete lead records M3 log_opening_gross p,4.1300296516055823e-14,1e-08
+Complete lead records M3 log_opening_gross Holm,0.0,1e-08
+Complete lead records M3 log_imdb_votes coefficients,1.4432899320127035e-14,1e-08
+Complete lead records M3 log_imdb_votes HC3 SE,5.551115123125783e-16,1e-08
+Complete lead records M3 log_imdb_votes intervals,1.554312234475219e-14,1e-08
+Complete lead records M3 log_imdb_votes p,2.5868196473766147e-14,1e-08
+Complete lead records M3 log_imdb_votes Holm,0.0,1e-08
+Omit corrected film M3 log_opening_gross coefficients,1.509903313490213e-14,1e-08
+Omit corrected film M3 log_opening_gross HC3 SE,3.219646771412954e-15,1e-08
+Omit corrected film M3 log_opening_gross intervals,2.1760371282653068e-14,1e-08
+Omit corrected film M3 log_opening_gross p,3.530509218307998e-14,1e-08
+Omit corrected film M3 log_opening_gross Holm,0.0,1e-08
+Omit corrected film M3 log_imdb_votes coefficients,9.769962616701378e-15,1e-08
+Omit corrected film M3 log_imdb_votes HC3 SE,2.886579864025407e-15,1e-08
+Omit corrected film M3 log_imdb_votes intervals,1.1102230246251565e-14,1e-08
+Omit corrected film M3 log_imdb_votes p,1.1102230246251565e-14,1e-08
+Omit corrected film M3 log_imdb_votes Holm,0.0,1e-08
+Omit corrected film M3 gross_minus_votes_sd coefficients,3.2751579226442118e-15,1e-08
+Omit corrected film M3 gross_minus_votes_sd HC3 SE,3.774758283725532e-15,1e-08
+Omit corrected film M3 gross_minus_votes_sd intervals,8.215650382226158e-15,1e-08
+Omit corrected film M3 gross_minus_votes_sd p,1.3877787807814457e-14,1e-08
+Omit corrected film M3 gross_minus_votes_sd Holm,0.0,1e-08
+Omit corrected film pairing,3.5041414214731503e-16,1e-08
+Omit film and reselect genres M3 log_opening_gross coefficients,7.549516567451064e-15,1e-08
+Omit film and reselect genres M3 log_opening_gross HC3 SE,1.6653345369377348e-15,1e-08
+Omit film and reselect genres M3 log_opening_gross intervals,7.66053886991358e-15,1e-08
+Omit film and reselect genres M3 log_opening_gross p,3.6193270602780103e-14,1e-08
+Omit film and reselect genres M3 log_opening_gross Holm,0.0,1e-08
+Omit film and reselect genres M3 log_imdb_votes coefficients,5.995204332975845e-15,1e-08
+Omit film and reselect genres M3 log_imdb_votes HC3 SE,1.4432899320127035e-15,1e-08
+Omit film and reselect genres M3 log_imdb_votes intervals,6.217248937900877e-15,1e-08
+Omit film and reselect genres M3 log_imdb_votes p,1.3322676295501878e-14,1e-08
+Omit film and reselect genres M3 log_imdb_votes Holm,0.0,1e-08
+Omit film and reselect genres M3 gross_minus_votes_sd coefficients,3.9968028886505635e-15,1e-08
+Omit film and reselect genres M3 gross_minus_votes_sd HC3 SE,3.7470027081099033e-16,1e-08
+Omit film and reselect genres M3 gross_minus_votes_sd intervals,4.440892098500626e-15,1e-08
+Omit film and reselect genres M3 gross_minus_votes_sd p,5.245803791353865e-15,1e-08
+Omit film and reselect genres M3 gross_minus_votes_sd Holm,0.0,1e-08
+Omit film and reselect genres pairing,1.734723475976807e-16,1e-08
+Fixed genres - 600+ theaters M3 log_opening_gross coefficients,8.215650382226158e-15,1e-08
+Fixed genres - 600+ theaters M3 log_opening_gross HC3 SE,1.2101430968414206e-14,1e-08
+Fixed genres - 600+ theaters M3 log_opening_gross intervals,3.197442310920451e-14,1e-08
+Fixed genres - 600+ theaters M3 log_opening_gross p,1.559863349598345e-14,1e-08
+Fixed genres - 600+ theaters M3 log_opening_gross Holm,0.0,1e-08
+Fixed genres - 600+ theaters M3 log_imdb_votes coefficients,1.2989609388114332e-14,1e-08
+Fixed genres - 600+ theaters M3 log_imdb_votes HC3 SE,4.6629367034256575e-15,1e-08
+Fixed genres - 600+ theaters M3 log_imdb_votes intervals,1.865174681370263e-14,1e-08
+Fixed genres - 600+ theaters M3 log_imdb_votes p,2.5202062658991053e-14,1e-08
+Fixed genres - 600+ theaters M3 log_imdb_votes Holm,0.0,1e-08
+Fixed genres - 600+ theaters M3 gross_minus_votes_sd coefficients,4.440892098500626e-15,1e-08
+Fixed genres - 600+ theaters M3 gross_minus_votes_sd HC3 SE,1.1102230246251565e-15,1e-08
+Fixed genres - 600+ theaters M3 gross_minus_votes_sd intervals,7.105427357601002e-15,1e-08
+Fixed genres - 600+ theaters M3 gross_minus_votes_sd p,7.605027718682322e-15,1e-08
+Fixed genres - 600+ theaters M3 gross_minus_votes_sd Holm,0.0,1e-08
+Fixed genres - 600+ theaters pairing,4.85722573273506e-16,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_opening_gross coefficients,1.1546319456101628e-14,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_opening_gross HC3 SE,1.0547118733938987e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_opening_gross intervals,1.3322676295501878e-14,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_opening_gross p,2.6645352591003757e-14,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_opening_gross Holm,0.0,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_imdb_votes coefficients,4.6629367034256575e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_imdb_votes HC3 SE,3.219646771412954e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_imdb_votes intervals,8.104628079763643e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_imdb_votes p,9.658940314238862e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 log_imdb_votes Holm,0.0,1e-08
+Fixed genres - Excluding 2020-2021 M3 gross_minus_votes_sd coefficients,3.1086244689504383e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 gross_minus_votes_sd HC3 SE,4.718447854656915e-16,1e-08
+Fixed genres - Excluding 2020-2021 M3 gross_minus_votes_sd intervals,3.552713678800501e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 gross_minus_votes_sd p,2.9976021664879227e-15,1e-08
+Fixed genres - Excluding 2020-2021 M3 gross_minus_votes_sd Holm,0.0,1e-08
+Fixed genres - Excluding 2020-2021 pairing,4.3194614551822497e-16,1e-08
+Fixed genres - Including missing budgets M3 log_opening_gross coefficients,2.3092638912203256e-14,1e-08
+Fixed genres - Including missing budgets M3 log_opening_gross HC3 SE,2.7755575615628914e-15,1e-08
+Fixed genres - Including missing budgets M3 log_opening_gross intervals,2.886579864025407e-14,1e-08
+Fixed genres - Including missing budgets M3 log_opening_gross p,4.1300296516055823e-14,1e-08
+Fixed genres - Including missing budgets M3 log_opening_gross singleton slopes,1.2434497875801753e-14,1e-08
+Fixed genres - Including missing budgets M3 log_opening_gross Holm,0.0,1e-08
+Fixed genres - Including missing budgets M3 log_imdb_votes coefficients,1.4432899320127035e-14,1e-08
+Fixed genres - Including missing budgets M3 log_imdb_votes HC3 SE,5.551115123125783e-16,1e-08
+Fixed genres - Including missing budgets M3 log_imdb_votes intervals,1.554312234475219e-14,1e-08
+Fixed genres - Including missing budgets M3 log_imdb_votes p,2.5868196473766147e-14,1e-08
+Fixed genres - Including missing budgets M3 log_imdb_votes singleton slopes,3.26405569239796e-14,1e-08
+Fixed genres - Including missing budgets M3 log_imdb_votes Holm,0.0,1e-08
+Fixed genres - Including missing budgets M3 gross_minus_votes_sd coefficients,2.6645352591003757e-15,1e-08
+Fixed genres - Including missing budgets M3 gross_minus_votes_sd HC3 SE,3.3306690738754696e-16,1e-08
+Fixed genres - Including missing budgets M3 gross_minus_votes_sd intervals,2.886579864025407e-15,1e-08
+Fixed genres - Including missing budgets M3 gross_minus_votes_sd p,1.709743457922741e-14,1e-08
+Fixed genres - Including missing budgets M3 gross_minus_votes_sd singleton slopes,2.3092638912203256e-14,1e-08
+Fixed genres - Including missing budgets M3 gross_minus_votes_sd Holm,0.0,1e-08
+Fixed genres - Including missing budgets pairing,4.891920202254596e-16,1e-08
+Archived budget audit M3 log_opening_gross coefficients,2.042810365310288e-14,1e-08
+Archived budget audit M3 log_opening_gross HC3 SE,2.19824158875781e-14,1e-08
+Archived budget audit M3 log_opening_gross intervals,6.394884621840902e-14,1e-08
+Archived budget audit M3 log_opening_gross p,4.04121180963557e-14,1e-08
+Archived budget audit M3 log_opening_gross Holm,0.0,1e-08
+Archived budget audit M3 log_imdb_votes coefficients,4.9960036108132044e-15,1e-08
+Archived budget audit M3 log_imdb_votes HC3 SE,4.3298697960381105e-15,1e-08
+Archived budget audit M3 log_imdb_votes intervals,1.2878587085651816e-14,1e-08
+Archived budget audit M3 log_imdb_votes p,1.765254609153999e-14,1e-08
+Archived budget audit M3 log_imdb_votes Holm,0.0,1e-08
+Archived budget audit M3 gross_minus_votes_sd coefficients,5.329070518200751e-15,1e-08
+Archived budget audit M3 gross_minus_votes_sd HC3 SE,7.105427357601002e-15,1e-08
+Archived budget audit M3 gross_minus_votes_sd intervals,1.9539925233402755e-14,1e-08
+Archived budget audit M3 gross_minus_votes_sd p,6.106226635438361e-15,1e-08
+Archived budget audit M3 gross_minus_votes_sd Holm,0.0,1e-08
+Archived budget audit pairing,4.3194614551822497e-16,1e-08
+Distributor and cubic reach M3 log_opening_gross coefficients,2.5635743527985255e-14,1e-08
+Distributor and cubic reach M3 log_opening_gross HC3 SE,1.0066947275788607e-13,1e-08
+Distributor and cubic reach M3 log_opening_gross intervals,2.0328183580886616e-13,1e-08
+Distributor and cubic reach M3 log_opening_gross p,1.8995915951336428e-13,1e-08
+Distributor and cubic reach M3 log_opening_gross Holm,0.0,1e-08
+Distributor and cubic reach M3 log_imdb_votes coefficients,5.3734794391857577e-14,1e-08
+Distributor and cubic reach M3 log_imdb_votes HC3 SE,3.042011087472929e-14,1e-08
+Distributor and cubic reach M3 log_imdb_votes intervals,7.238654120556021e-14,1e-08
+Distributor and cubic reach M3 log_imdb_votes p,9.525713551283843e-14,1e-08
+Distributor and cubic reach M3 log_imdb_votes Holm,0.0,1e-08
+Distributor and cubic reach M3 gross_minus_votes_sd coefficients,2.09277040141842e-14,1e-08
+Distributor and cubic reach M3 gross_minus_votes_sd HC3 SE,8.604228440844963e-15,1e-08
+Distributor and cubic reach M3 gross_minus_votes_sd intervals,3.3584246494910985e-14,1e-08
+Distributor and cubic reach M3 gross_minus_votes_sd p,8.271161533457416e-14,1e-08
+Distributor and cubic reach M3 gross_minus_votes_sd Holm,0.0,1e-08
+Distributor and cubic reach pairing,2.220446049250313e-16,1e-08
+Rated films M3 log_opening_gross coefficients,9.769962616701378e-15,1e-08
+Rated films M3 log_opening_gross HC3 SE,1.2656542480726785e-14,1e-08
+Rated films M3 log_opening_gross intervals,3.5083047578154947e-14,1e-08
+Rated films M3 log_opening_gross p,1.2934098236883074e-14,1e-08
+Rated films M3 log_opening_gross Holm,0.0,1e-08
+Rated films M3 log_imdb_votes coefficients,2.0539125955565396e-15,1e-08
+Rated films M3 log_imdb_votes HC3 SE,2.942091015256665e-15,1e-08
+Rated films M3 log_imdb_votes intervals,6.8833827526759706e-15,1e-08
+Rated films M3 log_imdb_votes p,6.217248937900877e-15,1e-08
+Rated films M3 log_imdb_votes Holm,0.0,1e-08
+Rated films plus age M3 log_opening_gross coefficients,6.217248937900877e-15,1e-08
+Rated films plus age M3 log_opening_gross HC3 SE,4.218847493575595e-15,1e-08
+Rated films plus age M3 log_opening_gross intervals,1.509903313490213e-14,1e-08
+Rated films plus age M3 log_opening_gross p,1.1934897514720433e-14,1e-08
+Rated films plus age M3 log_opening_gross Holm,0.0,1e-08
+Rated films plus age M3 log_imdb_votes coefficients,2.220446049250313e-15,1e-08
+Rated films plus age M3 log_imdb_votes HC3 SE,3.774758283725532e-15,1e-08
+Rated films plus age M3 log_imdb_votes intervals,9.769962616701378e-15,1e-08
+Rated films plus age M3 log_imdb_votes p,6.6058269965196814e-15,1e-08
+Rated films plus age M3 log_imdb_votes Holm,0.0,1e-08
+Cubic reach M3 log_opening_gross coefficients,7.494005416219807e-15,1e-08
+Cubic reach M3 log_opening_gross HC3 SE,7.405187574249794e-14,1e-08
+Cubic reach M3 log_opening_gross intervals,1.5221157667610896e-13,1e-08
+Cubic reach M3 log_opening_gross p,6.430966870141219e-14,1e-08
+Cubic reach M3 log_opening_gross Holm,0.0,1e-08
+Cubic reach M3 log_imdb_votes coefficients,1.264266469291897e-14,1e-08
+Cubic reach M3 log_imdb_votes HC3 SE,3.655409308578328e-14,1e-08
+Cubic reach M3 log_imdb_votes intervals,8.43769498715119e-14,1e-08
+Cubic reach M3 log_imdb_votes p,6.994405055138486e-14,1e-08
+Cubic reach M3 log_imdb_votes Holm,0.0,1e-08
+Cubic reach M3 gross_minus_votes_sd coefficients,9.825473767932635e-15,1e-08
+Cubic reach M3 gross_minus_votes_sd HC3 SE,1.6653345369377348e-15,1e-08
+Cubic reach M3 gross_minus_votes_sd intervals,1.2712053631958042e-14,1e-08
+Cubic reach M3 gross_minus_votes_sd p,3.297362383136715e-14,1e-08
+Cubic reach M3 gross_minus_votes_sd Holm,0.0,1e-08
+Cubic reach pairing,2.8796409701215e-16,1e-08
+Distributor labels M3 log_opening_gross coefficients,2.2426505097428162e-14,1e-08
+Distributor labels M3 log_opening_gross HC3 SE,2.4424906541753444e-15,1e-08
+Distributor labels M3 log_opening_gross intervals,2.398081733190338e-14,1e-08
+Distributor labels M3 log_opening_gross p,1.0702549957386509e-13,1e-08
+Distributor labels M3 log_opening_gross Holm,0.0,1e-08
+Distributor labels M3 log_imdb_votes coefficients,3.985700658404312e-14,1e-08
+Distributor labels M3 log_imdb_votes HC3 SE,3.885780586188048e-15,1e-08
+Distributor labels M3 log_imdb_votes intervals,4.7406523151494184e-14,1e-08
+Distributor labels M3 log_imdb_votes p,7.782663402622347e-14,1e-08
+Distributor labels M3 log_imdb_votes Holm,0.0,1e-08
+Distributor labels M3 gross_minus_votes_sd coefficients,1.354472090042691e-14,1e-08
+Distributor labels M3 gross_minus_votes_sd HC3 SE,4.107825191113079e-15,1e-08
+Distributor labels M3 gross_minus_votes_sd intervals,2.1649348980190553e-14,1e-08
+Distributor labels M3 gross_minus_votes_sd p,4.773959005888173e-14,1e-08
+Distributor labels M3 gross_minus_votes_sd Holm,0.0,1e-08
+Distributor labels pairing,8.049116928532385e-16,1e-08
+Add both benchmarks M3 log_opening_gross coefficients,5.0709436649754025e-14,1e-08
+Add both benchmarks M3 log_opening_gross HC3 SE,8.659739592076221e-15,1e-08
+Add both benchmarks M3 log_opening_gross intervals,5.795364188543317e-14,1e-08
+Add both benchmarks M3 log_opening_gross p,6.494804694057166e-14,1e-08
+Add both benchmarks M3 log_opening_gross Holm,0.0,1e-08
+Add both benchmarks M3 log_imdb_votes coefficients,5.939693181744587e-14,1e-08
+Add both benchmarks M3 log_imdb_votes HC3 SE,3.774758283725532e-15,1e-08
+Add both benchmarks M3 log_imdb_votes intervals,6.661338147750939e-14,1e-08
+Add both benchmarks M3 log_imdb_votes p,4.0745185003743245e-14,1e-08
+Add both benchmarks M3 log_imdb_votes Holm,0.0,1e-08
+Add both benchmarks M3 gross_minus_votes_sd coefficients,3.552713678800501e-15,1e-08
+Add both benchmarks M3 gross_minus_votes_sd HC3 SE,8.659739592076221e-15,1e-08
+Add both benchmarks M3 gross_minus_votes_sd intervals,1.9095836023552692e-14,1e-08
+Add both benchmarks M3 gross_minus_votes_sd p,5.6066262743570405e-15,1e-08
+Add both benchmarks M3 gross_minus_votes_sd Holm,0.0,1e-08
+Add both benchmarks pairing,1.3149203947904198e-15,1e-08
+Three features on main M3 log_opening_gross coefficients,2.1316282072803006e-14,1e-08
+Three features on main M3 log_opening_gross HC3 SE,3.885780586188048e-15,1e-08
+Three features on main M3 log_opening_gross intervals,2.886579864025407e-14,1e-08
+Three features on main M3 log_opening_gross p,2.853273173286652e-14,1e-08
+Three features on main M3 log_imdb_votes coefficients,5.329070518200751e-15,1e-08
+Three features on main M3 log_imdb_votes HC3 SE,1.5543122344752192e-15,1e-08
+Three features on main M3 log_imdb_votes intervals,8.104628079763643e-15,1e-08
+Three features on main M3 log_imdb_votes p,1.942890293094024e-14,1e-08
+Include undetected faces M3 log_opening_gross coefficients,1.509903313490213e-14,1e-08
+Include undetected faces M3 log_opening_gross HC3 SE,3.885780586188048e-15,1e-08
+Include undetected faces M3 log_opening_gross intervals,2.2648549702353193e-14,1e-08
+Include undetected faces M3 log_opening_gross p,1.887379141862766e-14,1e-08
+Include undetected faces M3 log_imdb_votes coefficients,5.773159728050814e-15,1e-08
+Include undetected faces M3 log_imdb_votes HC3 SE,1.1657341758564144e-15,1e-08
+Include undetected faces M3 log_imdb_votes intervals,5.995204332975845e-15,1e-08
+Include undetected faces M3 log_imdb_votes p,1.1213252548714081e-14,1e-08
+Only detail_concentration M3 log_opening_gross coefficients,4.052314039881821e-15,1e-08
+Only detail_concentration M3 log_opening_gross HC3 SE,3.4416913763379853e-15,1e-08
+Only detail_concentration M3 log_opening_gross intervals,9.325873406851315e-15,1e-08
+Only detail_concentration M3 log_opening_gross p,2.7644553313166398e-14,1e-08
+Only detail_concentration M3 log_imdb_votes coefficients,4.163336342344337e-15,1e-08
+Only detail_concentration M3 log_imdb_votes HC3 SE,1.4432899320127035e-15,1e-08
+Only detail_concentration M3 log_imdb_votes intervals,5.218048215738236e-15,1e-08
+Only detail_concentration M3 log_imdb_votes p,1.5987211554602254e-14,1e-08
+Only detail_spatial_compactness M3 log_opening_gross coefficients,6.8833827526759706e-15,1e-08
+Only detail_spatial_compactness M3 log_opening_gross HC3 SE,1.5543122344752192e-15,1e-08
+Only detail_spatial_compactness M3 log_opening_gross intervals,7.105427357601002e-15,1e-08
+Only detail_spatial_compactness M3 log_opening_gross p,3.674838211509268e-14,1e-08
+Only detail_spatial_compactness M3 log_imdb_votes coefficients,1.3988810110276972e-14,1e-08
+Only detail_spatial_compactness M3 log_imdb_votes HC3 SE,6.661338147750939e-16,1e-08
+Only detail_spatial_compactness M3 log_imdb_votes intervals,1.532107773982716e-14,1e-08
+Only detail_spatial_compactness M3 log_imdb_votes p,1.6209256159527285e-14,1e-08
+Only face_area_gap M3 log_opening_gross coefficients,2.6645352591003757e-14,1e-08
+Only face_area_gap M3 log_opening_gross HC3 SE,2.7755575615628914e-15,1e-08
+Only face_area_gap M3 log_opening_gross intervals,3.197442310920451e-14,1e-08
+Only face_area_gap M3 log_opening_gross p,2.398081733190338e-14,1e-08
+Only face_area_gap M3 log_imdb_votes coefficients,7.105427357601002e-15,1e-08
+Only face_area_gap M3 log_imdb_votes HC3 SE,1.7763568394002505e-15,1e-08
+Only face_area_gap M3 log_imdb_votes intervals,7.549516567451064e-15,1e-08
+Only face_area_gap M3 log_imdb_votes p,1.5432100042289676e-14,1e-08
+Only face_surround_detail_contrast M3 log_opening_gross coefficients,6.13398221105399e-15,1e-08
+Only face_surround_detail_contrast M3 log_opening_gross HC3 SE,3.497202527569243e-15,1e-08
+Only face_surround_detail_contrast M3 log_opening_gross intervals,1.021405182655144e-14,1e-08
+Only face_surround_detail_contrast M3 log_opening_gross p,2.6700863742235015e-14,1e-08
+Only face_surround_detail_contrast M3 log_imdb_votes coefficients,5.773159728050814e-15,1e-08
+Only face_surround_detail_contrast M3 log_imdb_votes HC3 SE,9.992007221626409e-16,1e-08
+Only face_surround_detail_contrast M3 log_imdb_votes intervals,7.105427357601002e-15,1e-08
+Only face_surround_detail_contrast M3 log_imdb_votes p,1.2323475573339238e-14,1e-08
