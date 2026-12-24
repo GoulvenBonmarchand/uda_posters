@@ -7,7 +7,7 @@ from scipy.stats import spearmanr
 from sklearn.metrics import cohen_kappa_score
 
 ROOT = Path(__file__).resolve().parent
-SAMPLE = ROOT.parents[1] / "Data/processed/film_sample_features.csv"
+SAMPLE = ROOT.parent / "Data/processed/film_sample_features.csv"
 KEYS = ["annotation_id", "poster_file"]
 CONSTRUCTS = {
     "detail_concentration": ("detail_concentration_1_to_5", "canny_edge_fraction"),

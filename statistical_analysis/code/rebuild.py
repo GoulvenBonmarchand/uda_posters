@@ -4,6 +4,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from posters import poster_features
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from link_films import openings
 
 ROOT = Path(__file__).resolve().parents[1]

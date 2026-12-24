@@ -41,7 +41,7 @@ for outcome in d.columns[-3:]:
     if outcome!='gross_minus_votes_sd':
         np.testing.assert_allclose(est.beta_pct,100*np.expm1(focus),atol=1e-7)
 for code in ['EN','CN']:
-    doc = Document(root/f'Team6_E_{code}.docx')
+    doc = Document(root.parent/'deliverables'/f'Team6_E_{code}.docx')
     assert len(doc.inline_shapes)==6 and len(doc.tables)==7
     for index in [3,4,5,6,7]:
         csv = pd.read_csv(results/f'Table_E{index}.csv',dtype=str,keep_default_na=False)
