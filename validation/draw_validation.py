@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
-SAMPLE = ROOT.parents[1] / "Data/processed/film_sample_features.csv"
+SAMPLE = ROOT.parent / "Data/processed/film_sample_features.csv"
 SALT = "team-6-expanded-proposal-2026-12-11"
 
 

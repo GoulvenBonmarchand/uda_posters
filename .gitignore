@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/.venv-analysis/
+/statistical_analysis/inputs/*
+!/statistical_analysis/inputs/validation_ids.csv
+/deliverables/Team6_E_*.docx

@@ -257,6 +257,6 @@ def make():
         p.paragraph_format.left_indent=Cm(.7)
         p.paragraph_format.first_line_indent=Cm(-.7)
         for v in [a,b,c]:font(p.add_run(v),10,False,v==b)
-    doc.save(ROOT/L('Team6_E_EN.docx','Team6_E_CN.docx'))
+    doc.save(ROOT.parent/'deliverables'/L('Team6_E_EN.docx','Team6_E_CN.docx'))
 for cn in [False,True]:
     make()
